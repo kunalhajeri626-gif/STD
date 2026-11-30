@@ -1,2 +1,5 @@
-def student(name, usn, college, city):
-    return name, usn, college, city
+def add(a, b):
+    return a + b
+
+def subtract(a, b):
+    return a - b
